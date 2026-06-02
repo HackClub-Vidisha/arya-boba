@@ -1,0 +1,16 @@
+*{
+    color:rgb(104, 4, 4);
+    background-color: rgb(0, 255, 128);
+}   
+
+img {
+    width:800px;
+}title {
+    color:black;
+}
+body {
+  font-family: "Pinyon Script", cursive;
+  font-weight: 500;
+  font-style: normal;
+}
+
